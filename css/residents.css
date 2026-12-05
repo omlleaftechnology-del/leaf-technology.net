@@ -152,3 +152,4 @@ a.partner-logo:hover img{transform:scale(1.04)}
 @media(max-width:900px){.unitly-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.unitly-benefit-grid{grid-template-columns:1fr}.unitly-benefit-grid>.unitly-info-card:first-child .unitly-card-top{font-size:32px}}
 
+.gp-logo{display:block;box-sizing:content-box;width:172px;max-width:100%;height:auto;background:#fff;padding:14px 18px}
