@@ -1,13 +1,15 @@
 .development-final-invitation{padding-bottom:var(--section)}
 /* Development: portfolio */
 .development-approach-intro{max-width:60ch;font-size:19px;margin-bottom:48px}
-.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px var(--gap)}
-.portfolio-project{display:flex;flex-direction:column;gap:24px;min-width:0}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+/* The same double black frame as the Coming soon cards, so white logos do not float on a white page */
+.portfolio-project{display:flex;flex-direction:column;min-width:0;padding:18px;border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:-9px;transition:outline-offset var(--t-hover) var(--ease-out)}
+.portfolio-project:hover{outline-offset:-6px}
 .portfolio-logo{display:grid;place-items:center;background:#fff;height:240px;padding:28px}
 .portfolio-logo-dark{background:#0b0b0b}
 .portfolio-logo img{width:100%;height:100%;max-width:200px;max-height:170px;object-fit:contain}
 .portfolio-logo img.logo-wide{max-width:260px}
-.portfolio-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}
+.portfolio-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0;padding:24px clamp(10px,1.4vw,20px) 12px;border-top:1px solid var(--ink)}
 .portfolio-copy h3{font-size:26px}
 .portfolio-copy p{font-size:16px;margin-bottom:20px}
 .portfolio-copy .text-link{margin-top:auto}
