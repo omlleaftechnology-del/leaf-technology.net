@@ -6,13 +6,14 @@
 .portfolio-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px var(--gap)}
 .portfolio-project{position:relative;display:flex;flex-direction:column;min-width:0;transition:transform var(--t-hover) var(--ease-out)}
 .portfolio-project:hover{transform:translateY(-2px)}
-.portfolio-logo{display:grid;place-items:center;aspect-ratio:1/1;background:#f4f4f4;overflow:hidden;padding:12%}
+.portfolio-logo{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#f4f4f4;overflow:hidden}
 .portfolio-logo-dark{background:#0b0b0b}
-.portfolio-logo img{width:100%;height:100%;max-width:190px;max-height:130px;object-fit:contain;mix-blend-mode:multiply;transition:transform 600ms var(--ease-out)}
-.portfolio-logo img.logo-wide{max-width:210px}
+.portfolio-logo img{width:84%;height:auto;object-fit:contain;mix-blend-mode:multiply;transition:transform 600ms var(--ease-out)}
 /* This file has an off-white backdrop: lift it to pure white so multiply removes it */
 .portfolio-logo img[src$="pivert-logo.webp"]{filter:brightness(1.04)}
-.portfolio-logo-dark img{max-height:170px;mix-blend-mode:normal}
+/* The square files carry their own margins: size them by the stage height */
+.portfolio-logo img[width="500"]{width:auto;height:100%}
+.portfolio-logo-dark img{mix-blend-mode:normal}
 .portfolio-project:hover .portfolio-logo img{transform:scale(1.03)}
 .portfolio-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0;margin-top:24px;padding-top:20px;border-top:1px solid #d9d9d9;position:relative}
 .portfolio-copy::before{content:'';position:absolute;left:0;top:-1px;width:32px;height:2px;background:var(--ink);transition:width 500ms var(--ease-out)}
@@ -24,7 +25,7 @@
 .portfolio-copy .text-link::after{content:'';position:absolute;inset:0}
 @media(max-width:1100px){
  .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .portfolio-logo{aspect-ratio:16/10}
+ .portfolio-logo{aspect-ratio:16/9}
 }
 @media(max-width:560px){
  .portfolio-grid{grid-template-columns:1fr}
