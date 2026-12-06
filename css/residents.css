@@ -13,9 +13,6 @@
 .unitly-feature-grid:not(.is-soon)>.unitly-info-card:first-child,.unitly-benefit-grid>.unitly-info-card:first-child{grid-column:span 2}
 .unitly-feature-grid:not(.is-soon)>.unitly-info-card:first-child .unitly-card-top,.unitly-benefit-grid>.unitly-info-card:first-child .unitly-card-top{font-size:56px}
 .unitly-feature-grid.is-soon{grid-template-columns:repeat(2,minmax(0,1fr))}
-.is-soon .unitly-info-card{background:var(--deep);color:var(--deep-ink);min-height:220px}
-.is-soon .unitly-info-card:hover{background:#2a2a2a}
-.is-soon .unitly-info-card h3,.is-soon .unitly-info-card p{color:var(--deep-ink)}
 .unitly-benefits{padding-top:0}
 .unitly-benefits .unitly-info-card{background:var(--light)}
 .unitly-benefits .unitly-info-card:hover{background:var(--surface)}
@@ -151,5 +148,8 @@ a.partner-logo:hover img{transform:scale(1.04)}
 .unitly-benefit-grid>.unitly-info-card:first-child .unitly-card-top{font-size:40px}
 @media(max-width:900px){.unitly-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.unitly-benefit-grid{grid-template-columns:1fr}.unitly-benefit-grid>.unitly-info-card:first-child .unitly-card-top{font-size:32px}}
-
-.gp-logo{display:block;box-sizing:content-box;width:172px;max-width:100%;height:auto;background:#fff;padding:14px 18px}
+/* Coming soon: white cards in a double black frame, logo or emoji on one line so the titles align */
+.is-soon .unitly-info-card{background:#fff;color:var(--ink);border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:-9px;min-height:220px;padding:clamp(32px,3vw,44px);transition:outline-offset var(--t-hover) var(--ease-out),transform var(--t-hover) var(--ease-out)}
+.is-soon .unitly-info-card:hover{background:#fff;outline-offset:-6px}
+.is-soon .unitly-card-top{display:flex;align-items:center;height:44px;margin-bottom:0;padding-bottom:0;margin-block-end:28px}
+.gp-logo{display:block;width:200px;max-width:100%;height:auto}
