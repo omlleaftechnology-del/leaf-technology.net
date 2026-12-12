@@ -153,3 +153,8 @@ a.partner-logo:hover img{transform:scale(1.04)}
 .is-soon .unitly-info-card:hover{background:#fff;outline-offset:-6px}
 .is-soon .unitly-card-top{display:flex;align-items:center;height:44px;margin-bottom:0;padding-bottom:0;margin-block-end:28px}
 .gp-logo{display:block;width:200px;max-width:100%;height:auto}
+/* Resident and contractor phones side by side; one under the other on narrow screens */
+.format-single-demo.demo-phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 24px;align-items:start}
+.demo-phone{min-width:0}
+.demo-phone h3{text-align:center;font-size:22px;letter-spacing:-.02em;margin:0 0 20px}
+@media(max-width:760px){.format-single-demo.demo-phones{grid-template-columns:minmax(0,1fr)}}
