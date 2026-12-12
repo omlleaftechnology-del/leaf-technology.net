@@ -158,3 +158,15 @@ a.partner-logo:hover img{transform:scale(1.04)}
 .demo-phone{min-width:0}
 .demo-phone h3{text-align:center;font-size:22px;letter-spacing:-.02em;margin:0 0 20px}
 @media(max-width:760px){.format-single-demo.demo-phones{grid-template-columns:minmax(0,1fr)}}
+/* Integrations and partners: the two logos side by side, in the same double frame */
+.unitly-integrations{margin-top:clamp(48px,5vw,72px)}
+.integration-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.integration-card{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:clamp(36px,4vw,56px) clamp(24px,3vw,44px);border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:-9px}
+.integration-logo{display:flex;align-items:center;justify-content:center;width:100%;height:64px;margin-bottom:24px}
+.integration-logo img{display:block;width:auto;height:auto;max-width:min(100%,240px);max-height:56px}
+.integration-logo img[src$="quickbooks-logo.svg"]{width:240px}
+.integration-logo img[src$="global-payments-logo.svg"]{width:220px}
+.integration-card p{margin:0;font-size:16px;max-width:42ch}
+.integration-soon{margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;border:1px solid var(--ink);padding:5px 10px}
+.unitly-feature-grid.is-soon>.unitly-info-card:only-child{grid-column:1/-1}
+@media(max-width:640px){.integration-grid{grid-template-columns:1fr}}
