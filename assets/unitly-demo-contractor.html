@@ -1397,26 +1397,60 @@ html[dir=rtl] .bc-btn:not(.mid){direction:rtl;}
 .rn-way.off { opacity: .5; cursor: default; }
 /* Only what the contractor&#x27;s page adds to the site&#x27;s own styles (/css/styles.css). */
 [hidden]{display:none !important;}
-.pro-facts{margin-bottom:14px;}
-.pro-facts b{display:block;}
 .pro-text{font-size:15px; line-height:1.55; white-space:pre-line; overflow-wrap:anywhere; margin:0;}
-.pro-person{margin-bottom:10px; cursor:default;}
 .pro-photos{display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:8px; margin-bottom:12px;}
 .pro-photos img, .pro-photos video{width:100%; aspect-ratio:1; object-fit:cover; border-radius:12px; border:1px solid var(--g200); display:block;}
 .pro-add{position:relative; box-sizing:border-box; width:100%; min-height:48px; margin-bottom:18px; border-style:dashed; cursor:pointer;}
 .pro-add input{position:absolute; opacity:0; width:1px; height:1px;}
 .pro-add:focus-within{border-color:var(--brand); box-shadow:0 0 0 4px rgba(var(--brand-rgb),.14);}
+.pro-release{display:block; margin:18px auto 0; background:none; border:none; font:inherit; font-size:13px; font-weight:700; color:#8a1f1f; cursor:pointer; padding:10px;}
 .pro-ok{color:var(--brand-dark); font-size:13px; font-weight:700; margin:12px 0 0;}
 .pro-error{color:#8a1f1f; font-size:13px; font-weight:700; margin:12px 0 0;}
-.req-row .req-when.urgent{color:#a32617; font-weight:700;}
 #viewRoot .pm-section .btn-primary + .btn-secondary{margin-top:10px;}
 @media (min-width:900px){
-  .req-row .req-main .req-when{display:block;}
   .header-right .lang-menu-wrap{margin-inline-start:4px;}
 }
 @media (max-width:520px){
   .header-right .lang-trigger span{display:none;}
 }
+
+/* jobs as cards */
+.pj-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr)); gap:12px; margin-bottom:24px;}
+.pj-card{box-sizing:border-box; display:flex; flex-direction:column; gap:12px; width:100%; padding:16px; border:1px solid var(--g200); border-radius:22px; background:#fff; box-shadow:0 1px 2px rgba(20,30,20,.04), 0 6px 20px rgba(20,30,20,.05); font:inherit; color:inherit; text-align:start;}
+button.pj-card{cursor:pointer; transition:transform .15s, box-shadow .15s;}
+button.pj-card:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(20,30,20,.10);}
+button.pj-card:active{transform:scale(.99);}
+.pj-card.free{border-color:var(--brand);}
+.pj-top{display:flex; align-items:center; gap:12px;}
+.pj-ic{flex:none; width:46px; height:46px; border-radius:15px; display:flex; align-items:center; justify-content:center; background:rgba(var(--brand-rgb),.09); color:var(--brand-dark);}
+.pj-card.urgent .pj-ic{background:#fdeae8; color:#a32617;}
+.pj-name{flex:1; min-width:0; overflow-wrap:anywhere;}
+.pj-name b{display:block; font-size:16px; font-weight:800;}
+.pj-name small{display:block; font-size:12.5px; color:var(--g600);}
+.pj-text{margin:0; font-size:14.5px; line-height:1.5; white-space:pre-line; overflow-wrap:anywhere;}
+.pj-text.clamp{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+.pj-foot{display:flex; flex-wrap:wrap; align-items:center; gap:8px; border-top:1px solid var(--g200); padding-top:12px; margin-top:auto;}
+.pj-num{margin-inline-start:auto; font-size:12px; color:var(--g500);}
+.pj-chip{display:inline-block; flex:none; padding:5px 11px; border-radius:999px; font-size:12px; font-weight:700;}
+.pj-chip.todo{background:#fdf0d5; color:#7a4f00;}
+.pj-chip.set{background:var(--brand); color:#fff;}
+.pj-chip.done{background:#e5f3e9; color:#1d6437;}
+.pj-chip.urgent{background:#fdeae8; color:#a32617;}
+.pj-btns{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:auto;}
+.pj-btns .btn{margin:0 !important;}
+.pj-states{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px;}
+.pj-info{border:1px solid var(--g200); border-radius:18px; padding:2px 14px; margin-bottom:16px;}
+.pj-line{display:flex; align-items:flex-start; gap:12px; font-size:14px;}
+.pj-line svg{flex:none; margin-top:1px; color:var(--g500);}
+.pj-line b{display:block; font-weight:700; overflow-wrap:anywhere;}
+.pj-line small{display:block; font-size:12px; color:var(--g500);}
+.pj-info .pj-line{padding:12px 0;}
+.pj-info .pj-line + .pj-line{border-top:1px solid var(--g200);}
+.pj-person{display:flex; align-items:center; gap:12px;}
+.pj-av{flex:none; width:46px; height:46px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--brand); color:#fff; font-weight:800;}
+.pj-round{flex:none; width:46px; height:46px; border-radius:50%; display:flex; align-items:center; justify-content:center; border:1px solid var(--g200); color:var(--black); background:#fff;}
+.pj-round:hover{border-color:var(--brand);}
+.pj-round:active{transform:scale(.94);}
 :root{--brand:#1B1C1B;--brand-dark:#141514;--brand-tint:#F1F1F1;--brand-tint-2:#E4E4E4;--brand-rgb:27,28,27;}&lt;/style&gt;
 &lt;/head&gt;
 &lt;body class=&quot;login-mode&quot;&gt;
@@ -1436,7 +1470,7 @@ html[dir=rtl] .bc-btn:not(.mid){direction:rtl;}
 &lt;/footer&gt;
 &lt;script&gt;try{if(!localStorage.getItem(&#x27;pro_lang&#x27;))localStorage.setItem(&#x27;pro_lang&#x27;,&#x27;en&#x27;)}catch(e){}
 (function(){
-  var data = {&quot;company&quot;: &quot;Unitly&quot;, &quot;name&quot;: &quot;Marc Dubois&quot;, &quot;profile&quot;: {&quot;firstName&quot;: &quot;Marc&quot;, &quot;lastName&quot;: &quot;Dubois&quot;, &quot;phone&quot;: &quot;514 555-0142&quot;, &quot;email&quot;: &quot;marc@example.com&quot;, &quot;hasPassword&quot;: false, &quot;askCurrent&quot;: false}, &quot;jobs&quot;: [{&quot;id&quot;: 128, &quot;category&quot;: &quot;plumbing&quot;, &quot;description&quot;: &quot;Water is leaking under the kitchen sink, the cabinet is wet.&quot;, &quot;status&quot;: &quot;in_progress&quot;, &quot;urgent&quot;: true, &quot;preferredDate&quot;: &quot;2026-12-13&quot;, &quot;preferredTime&quot;: &quot;17:00&quot;, &quot;scheduledDate&quot;: null, &quot;scheduledTime&quot;: null, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-11 14:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;204&quot;, &quot;resident&quot;: &quot;Julie Tremblay&quot;, &quot;phone&quot;: &quot;514 555-0177&quot;, &quot;email&quot;: &quot;julie@example.com&quot;, &quot;photos&quot;: [{&quot;id&quot;: 1, &quot;video&quot;: false, &quot;work&quot;: false, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2U3ZTJkOCIvPjxyZWN0IHk9IjIyMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2M5YmRhOSIvPjxwYXRoIGQ9Ik03MCAwdjExMGgxMTB2MTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDkzOWIiIHN0cm9rZS13aWR0aD0iMjYiLz48cGF0aCBkPSJNMTgwIDEzNGMxNCAyMiAxNCAzNCAwIDM0cy0xNC0xMiAwLTM0WiIgZmlsbD0iIzRhOTBjOCIvPjxlbGxpcHNlIGN4PSIxODUiIGN5PSIyNDYiIHJ4PSI2MiIgcnk9IjEzIiBmaWxsPSIjNGE5MGM4IiBvcGFjaXR5PSIuNzUiLz48L3N2Zz4=&quot;}]}, {&quot;id&quot;: 131, &quot;category&quot;: &quot;electrical&quot;, &quot;description&quot;: &quot;The outlet in the bedroom stopped working.&quot;, &quot;status&quot;: &quot;in_progress&quot;, &quot;urgent&quot;: false, &quot;preferredDate&quot;: null, &quot;preferredTime&quot;: null, &quot;scheduledDate&quot;: &quot;2026-12-14&quot;, &quot;scheduledTime&quot;: &quot;10:30&quot;, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-11 14:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;311&quot;, &quot;resident&quot;: &quot;Sam Gagnon&quot;, &quot;phone&quot;: &quot;514 555-0188&quot;, &quot;email&quot;: &quot;sam@example.com&quot;, &quot;photos&quot;: [{&quot;id&quot;: 2, &quot;video&quot;: false, &quot;work&quot;: false, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2VlZWNlNyIvPjxyZWN0IHg9IjgwIiB5PSI2NSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjYzljNmJlIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNTAiIHI9IjQ2IiBmaWxsPSIjZTRlMWQ5Ii8+PHBhdGggZD0iTTEzMCAxMzJ2MjRNMTcwIDEzMnYyNCIgc3Ryb2tlPSIjNGI0YjRmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTcyIDcwbC0yNCAzNmgxNmwtMTIgMzAgMzQtNDRoLTE4bDE0LTIyWiIgZmlsbD0iI2M5OGEyYiIvPjwvc3ZnPg==&quot;}]}, {&quot;id&quot;: 117, &quot;category&quot;: &quot;plumbing&quot;, &quot;description&quot;: &quot;The bathroom tap keeps dripping.&quot;, &quot;status&quot;: &quot;completed&quot;, &quot;urgent&quot;: false, &quot;preferredDate&quot;: null, &quot;preferredTime&quot;: null, &quot;scheduledDate&quot;: &quot;2026-12-06&quot;, &quot;scheduledTime&quot;: &quot;09:00&quot;, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-06 15:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;105&quot;, &quot;resident&quot;: &quot;Nadia Roy&quot;, &quot;phone&quot;: &quot;&quot;, &quot;email&quot;: &quot;&quot;, &quot;photos&quot;: [{&quot;id&quot;: 3, &quot;video&quot;: false, &quot;work&quot;: true, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2RmZTdlMSIvPjxyZWN0IHk9IjIyMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2M5YmRhOSIvPjxwYXRoIGQ9Ik03MCAwdjExMGgxMTB2MTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiN2JlYzYiIHN0cm9rZS13aWR0aD0iMjYiLz48cmVjdCB4PSIxNjAiIHk9Ijk2IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSI1IiBmaWxsPSIjNjk3MTdiIi8+PGNpcmNsZSBjeD0iMjMyIiBjeT0iNjYiIHI9IjMwIiBmaWxsPSIjMmY4YTU3Ii8+PHBhdGggZD0iTTIxOCA2NmwxMCAxMCAxOC0yMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=&quot;}]}]}, signedIn = true, next = 100;
+  var data = {&quot;company&quot;: &quot;Unitly&quot;, &quot;name&quot;: &quot;Marc Dubois&quot;, &quot;profile&quot;: {&quot;firstName&quot;: &quot;Marc&quot;, &quot;lastName&quot;: &quot;Dubois&quot;, &quot;phone&quot;: &quot;514 555-0142&quot;, &quot;email&quot;: &quot;marc@example.com&quot;, &quot;hasPassword&quot;: false, &quot;askCurrent&quot;: false}, &quot;offers&quot;: [{&quot;id&quot;: 134, &quot;category&quot;: &quot;plumbing&quot;, &quot;description&quot;: &quot;The toilet keeps running.&quot;, &quot;urgent&quot;: false, &quot;preferredDate&quot;: &quot;2026-12-15&quot;, &quot;preferredTime&quot;: &quot;09:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;}], &quot;jobs&quot;: [{&quot;id&quot;: 128, &quot;category&quot;: &quot;plumbing&quot;, &quot;description&quot;: &quot;Water is leaking under the kitchen sink, the cabinet is wet.&quot;, &quot;status&quot;: &quot;in_progress&quot;, &quot;urgent&quot;: true, &quot;preferredDate&quot;: &quot;2026-12-13&quot;, &quot;preferredTime&quot;: &quot;17:00&quot;, &quot;scheduledDate&quot;: null, &quot;scheduledTime&quot;: null, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-11 14:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;204&quot;, &quot;resident&quot;: &quot;Julie Tremblay&quot;, &quot;phone&quot;: &quot;514 555-0177&quot;, &quot;email&quot;: &quot;julie@example.com&quot;, &quot;photos&quot;: [{&quot;id&quot;: 1, &quot;video&quot;: false, &quot;work&quot;: false, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2U3ZTJkOCIvPjxyZWN0IHk9IjIyMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2M5YmRhOSIvPjxwYXRoIGQ9Ik03MCAwdjExMGgxMTB2MTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDkzOWIiIHN0cm9rZS13aWR0aD0iMjYiLz48cGF0aCBkPSJNMTgwIDEzNGMxNCAyMiAxNCAzNCAwIDM0cy0xNC0xMiAwLTM0WiIgZmlsbD0iIzRhOTBjOCIvPjxlbGxpcHNlIGN4PSIxODUiIGN5PSIyNDYiIHJ4PSI2MiIgcnk9IjEzIiBmaWxsPSIjNGE5MGM4IiBvcGFjaXR5PSIuNzUiLz48L3N2Zz4=&quot;}]}, {&quot;id&quot;: 131, &quot;category&quot;: &quot;electrical&quot;, &quot;description&quot;: &quot;The outlet in the bedroom stopped working.&quot;, &quot;status&quot;: &quot;in_progress&quot;, &quot;urgent&quot;: false, &quot;preferredDate&quot;: null, &quot;preferredTime&quot;: null, &quot;scheduledDate&quot;: &quot;2026-12-14&quot;, &quot;scheduledTime&quot;: &quot;10:30&quot;, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-11 14:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;311&quot;, &quot;resident&quot;: &quot;Sam Gagnon&quot;, &quot;phone&quot;: &quot;514 555-0188&quot;, &quot;email&quot;: &quot;sam@example.com&quot;, &quot;photos&quot;: [{&quot;id&quot;: 2, &quot;video&quot;: false, &quot;work&quot;: false, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2VlZWNlNyIvPjxyZWN0IHg9IjgwIiB5PSI2NSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjYzljNmJlIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNTAiIHI9IjQ2IiBmaWxsPSIjZTRlMWQ5Ii8+PHBhdGggZD0iTTEzMCAxMzJ2MjRNMTcwIDEzMnYyNCIgc3Ryb2tlPSIjNGI0YjRmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTcyIDcwbC0yNCAzNmgxNmwtMTIgMzAgMzQtNDRoLTE4bDE0LTIyWiIgZmlsbD0iI2M5OGEyYiIvPjwvc3ZnPg==&quot;}]}, {&quot;id&quot;: 117, &quot;category&quot;: &quot;plumbing&quot;, &quot;description&quot;: &quot;The bathroom tap keeps dripping.&quot;, &quot;status&quot;: &quot;completed&quot;, &quot;urgent&quot;: false, &quot;preferredDate&quot;: null, &quot;preferredTime&quot;: null, &quot;scheduledDate&quot;: &quot;2026-12-06&quot;, &quot;scheduledTime&quot;: &quot;09:00&quot;, &quot;createdAt&quot;: &quot;2026-12-09 14:00:00&quot;, &quot;updatedAt&quot;: &quot;2026-12-06 15:00:00&quot;, &quot;building&quot;: &quot;Le Jardin&quot;, &quot;address&quot;: &quot;1200 Sample Street, Montreal&quot;, &quot;apartment&quot;: &quot;105&quot;, &quot;resident&quot;: &quot;Nadia Roy&quot;, &quot;phone&quot;: &quot;&quot;, &quot;email&quot;: &quot;&quot;, &quot;photos&quot;: [{&quot;id&quot;: 3, &quot;video&quot;: false, &quot;work&quot;: true, &quot;src&quot;: &quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMzAwIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2RmZTdlMSIvPjxyZWN0IHk9IjIyMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2M5YmRhOSIvPjxwYXRoIGQ9Ik03MCAwdjExMGgxMTB2MTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiN2JlYzYiIHN0cm9rZS13aWR0aD0iMjYiLz48cmVjdCB4PSIxNjAiIHk9Ijk2IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSI1IiBmaWxsPSIjNjk3MTdiIi8+PGNpcmNsZSBjeD0iMjMyIiBjeT0iNjYiIHI9IjMwIiBmaWxsPSIjMmY4YTU3Ii8+PHBhdGggZD0iTTIxOCA2NmwxMCAxMCAxOC0yMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=&quot;}]}]}, signedIn = true, next = 100;
   var reply = function(body, status){
     return Promise.resolve(new Response(JSON.stringify(body), {status: status || 200}));
   };
@@ -1451,6 +1485,21 @@ html[dir=rtl] .bc-btn:not(.mid){direction:rtl;}
       data.name = body.firstName + &#x27; &#x27; + body.lastName;
     } else if (path === &#x27;/email&#x27; &amp;&amp; method === &#x27;PUT&#x27;) data.profile.email = body.email;
     else if (path === &#x27;/password&#x27;) data.profile.hasPassword = true;
+    var offer = path.match(/^\/offers\/(\d+)\/(\w+)$/);
+    if (offer) {
+      var free = data.offers.filter(function(o){ return o.id === Number(offer[1]); })[0];
+      data.offers = data.offers.filter(function(o){ return o !== free; });
+      if (offer[2] === &#x27;take&#x27;) data.jobs.unshift(Object.assign({}, free, {
+        status: &#x27;assigned&#x27;, scheduledDate: null, scheduledTime: null, apartment: &#x27;402&#x27;,
+        resident: &#x27;Alex Martin&#x27;, phone: &#x27;514 555-0163&#x27;, email: &#x27;alex@example.com&#x27;, photos: [],
+        updatedAt: new Date().toISOString().replace(&#x27;T&#x27;, &#x27; &#x27;).slice(0, 19)
+      }));
+    }
+    if (/\/release$/.test(path)) {
+      var given = Number(path.split(&#x27;/&#x27;)[2]);
+      data.jobs = data.jobs.filter(function(j){ return j.id !== given; });
+      return reply({ok: true});
+    }
     var m = path.match(/^\/jobs\/(\d+)\/(\w+)$/);
     if (m) {
       var job = data.jobs.filter(function(j){ return j.id === Number(m[1]); })[0];
@@ -1893,6 +1942,9 @@ const P = {
 };
 const P_KEYS = [&#x27;profile&#x27;, &#x27;info&#x27;, &#x27;first&#x27;, &#x27;last&#x27;, &#x27;phone&#x27;, &#x27;keep&#x27;, &#x27;kept&#x27;, &#x27;mail&#x27;, &#x27;newMail&#x27;, &#x27;sendCode&#x27;, &#x27;confirm&#x27;, &#x27;mailSent&#x27;, &#x27;pass&#x27;, &#x27;newPass&#x27;, &#x27;curPass&#x27;, &#x27;passHint&#x27;, &#x27;passKept&#x27;, &#x27;lang&#x27;, &#x27;byPass&#x27;, &#x27;byCode&#x27;, &#x27;e_bad_password&#x27;, &#x27;e_bad_current&#x27;, &#x27;e_weak_password&#x27;, &#x27;e_taken&#x27;, &#x27;e_bad_email&#x27;, &#x27;e_bad_code&#x27;, &#x27;e_429&#x27;];
 for (const [l, words] of Object.entries(P)) P_KEYS.forEach((k, i) =&gt; (T[l][k] = words[i]));
+// the words of free jobs, in the languages of P
+for (const [k, words] of Object.entries({&quot;free&quot;: [&quot;Travaux libres&quot;, &quot;Free jobs&quot;, &quot;Вільні заявки&quot;, &quot;Trabajos libres&quot;, &quot;Свободные заявки&quot;, &quot;可接工单&quot;, &quot;طلبات متاحة&quot;, &quot;Trabalhos livres&quot;], &quot;take&quot;: [&quot;Prendre&quot;, &quot;Take it&quot;, &quot;Взяти&quot;, &quot;Tomar&quot;, &quot;Взять&quot;, &quot;接单&quot;, &quot;آخذها&quot;, &quot;Pegar&quot;], &quot;skip&quot;: [&quot;Pas pour moi&quot;, &quot;Not for me&quot;, &quot;Не для мене&quot;, &quot;No es para mí&quot;, &quot;Не для меня&quot;, &quot;不接&quot;, &quot;ليست لي&quot;, &quot;Não é para mim&quot;], &quot;release&quot;: [&quot;Je ne peux pas le faire&quot;, &quot;I cannot do it&quot;, &quot;Не зможу виконати&quot;, &quot;No puedo hacerlo&quot;, &quot;Не смогу выполнить&quot;, &quot;我做不了&quot;, &quot;لا أستطيع تنفيذها&quot;, &quot;Não posso fazer&quot;], &quot;releaseSure&quot;: [&quot;Rendre ce travail ? Il quittera votre liste.&quot;, &quot;Give this job back? It leaves your list.&quot;, &quot;Повернути цю заявку? Вона зникне з вашого списку.&quot;, &quot;¿Devolver este trabajo? Saldrá de su lista.&quot;, &quot;Вернуть эту заявку? Она пропадёт из вашего списка.&quot;, &quot;退回这个工单？它将从您的列表中移除。&quot;, &quot;إرجاع هذا الطلب؟ سيختفي من قائمتك.&quot;, &quot;Devolver este trabalho? Ele sairá da sua lista.&quot;], &quot;e_gone&quot;: [&quot;Ce travail n’est plus libre.&quot;, &quot;This job is no longer free.&quot;, &quot;Ця заявка вже не вільна.&quot;, &quot;Este trabajo ya no está libre.&quot;, &quot;Эта заявка уже занята.&quot;, &quot;该工单已被接走。&quot;, &quot;هذا الطلب لم يعد متاحًا.&quot;, &quot;Este trabalho já não está livre.&quot;]}))
+  [&#x27;fr&#x27;, &#x27;en&#x27;, &#x27;uk&#x27;, &#x27;es&#x27;, &#x27;ru&#x27;, &#x27;zh&#x27;, &#x27;ar&#x27;, &#x27;pt&#x27;].forEach((l, i) =&gt; (T[l][k] = words[i]));
 const NAMES = { fr: &#x27;Français&#x27;, en: &#x27;English&#x27;, uk: &#x27;Українська&#x27;, es: &#x27;Español&#x27;, ru: &#x27;Русский&#x27;, zh: &#x27;中文&#x27;, ar: &#x27;العربية&#x27;, pt: &#x27;Português&#x27; };
 const known = l =&gt; (T[l] ? l : null);
 const S = {
@@ -1941,6 +1993,34 @@ const TAB_ICONS = {
   history: &#x27;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;8.5&quot;/&gt;&lt;path d=&quot;M12 7.5V12l3 2&quot;/&gt;&#x27;,
   profile: &#x27;&lt;circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;3.4&quot;/&gt;&lt;path d=&quot;M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4&quot;/&gt;&#x27;,
 };
+
+// the same pictures as in the Office
+const CATEGORY_ICONS = {
+  plumbing: &#x27;&lt;path d=&quot;M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11Z&quot;/&gt;&#x27;,
+  electrical: &#x27;&lt;path d=&quot;M13 2 4 14h6l-1 8 9-12h-6l1-8Z&quot;/&gt;&#x27;,
+  cleaning: &#x27;&lt;path d=&quot;M12 3v3M5.5 5.5 7.6 7.6M19 5.5 16.9 7.6M4 12h3M17 12h3M12 18v3&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;4&quot;/&gt;&#x27;,
+  moving: &#x27;&lt;path d=&quot;M21 8 12 3 3 8l9 5 9-5Z&quot;/&gt;&lt;path d=&quot;M3 8v8l9 5 9-5V8&quot;/&gt;&lt;path d=&quot;M12 13v8&quot;/&gt;&#x27;,
+  drycleaning: &#x27;&lt;path d=&quot;M12 8a2.2 2.2 0 1 0-2.2-2.2&quot;/&gt;&lt;path d=&quot;M12 8v2.2l8.2 5.2a1 1 0 0 1-.6 1.8H4.4a1 1 0 0 1-.6-1.8L12 10.2&quot;/&gt;&#x27;,
+  carwash: &#x27;&lt;path d=&quot;M3 16v-3.5l2.2-1 2.3-4h8l3 4 2.5 1V16h-2&quot;/&gt;&lt;path d=&quot;M9.5 16h5&quot;/&gt;&lt;path d=&quot;M3 16h2&quot;/&gt;&lt;path d=&quot;M7.5 12h9&quot;/&gt;&lt;path d=&quot;M7 18.5a2.2 2.2 0 1 0 .01 0&quot;/&gt;&lt;path d=&quot;M17 18.5a2.2 2.2 0 1 0 .01 0&quot;/&gt;&#x27;,
+  tires: &#x27;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;3.5&quot;/&gt;&lt;path d=&quot;M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21&quot;/&gt;&#x27;,
+  furniture: &#x27;&lt;path d=&quot;M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3&quot;/&gt;&lt;path d=&quot;M3 13a2 2 0 0 1 4 0v1h10v-1a2 2 0 0 1 4 0v4H3v-4Z&quot;/&gt;&lt;path d=&quot;M6 17v2M18 17v2&quot;/&gt;&#x27;,
+  repairs: &#x27;&lt;path d=&quot;M14.7 6.5a4 4 0 0 0-5.4 5l-6 6L5 19.4l6-6a4 4 0 0 0 5-5.4l-2.4 2.4-2-2 2.4-2.4Z&quot;/&gt;&#x27;,
+  other: &#x27;&lt;circle cx=&quot;5&quot; cy=&quot;12&quot; r=&quot;1.5&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;1.5&quot;/&gt;&lt;circle cx=&quot;19&quot; cy=&quot;12&quot; r=&quot;1.5&quot;/&gt;&#x27;,
+};
+const PIN = &#x27;&lt;path d=&quot;M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;9.5&quot; r=&quot;2.5&quot;/&gt;&#x27;;
+const CAL = &#x27;&lt;rect x=&quot;4&quot; y=&quot;5.5&quot; width=&quot;16&quot; height=&quot;15&quot; rx=&quot;3&quot;/&gt;&lt;path d=&quot;M4 10h16M8.5 3.5v4M15.5 3.5v4&quot;/&gt;&#x27;;
+const PHONE = &#x27;&lt;path d=&quot;M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z&quot;/&gt;&#x27;;
+
+const kindName = j =&gt; esc(t().cats[j.category] || j.category);
+const kindIcon = j =&gt;
+  `&lt;span class=&quot;pj-ic&quot;&gt;${icon(CATEGORY_ICONS[j.category] || CATEGORY_ICONS.other, 22, 1.7)}&lt;/span&gt;`;
+const chip = (cls, text) =&gt; `&lt;span class=&quot;pj-chip ${cls}&quot;&gt;${text}&lt;/span&gt;`;
+const line = (d, main, small = &#x27;&#x27;) =&gt;
+  `&lt;div class=&quot;pj-line&quot;&gt;${icon(d, 18, 1.7)}&lt;div&gt;&lt;b&gt;${main}&lt;/b&gt;${small ? `&lt;small&gt;${small}&lt;/small&gt;` : &#x27;&#x27;}&lt;/div&gt;&lt;/div&gt;`;
+
+// the top of a job&#x27;s card: what kind of work, where, and how it stands
+const cardTop = (j, where, state) =&gt; `&lt;div class=&quot;pj-top&quot;&gt;${kindIcon(j)}
+  &lt;div class=&quot;pj-name&quot;&gt;&lt;b&gt;${kindName(j)}&lt;/b&gt;&lt;small&gt;${where}&lt;/small&gt;&lt;/div&gt;${state}&lt;/div&gt;`;
 
 // the language menu of the resident site
 function langMenu() {
@@ -2064,13 +2144,12 @@ function editView() {
 
 const jobState = j =&gt; {
   const V = t();
-  if (j.status === &#x27;completed&#x27;) return { cls: &#x27;done&#x27;, text: V.done };
+  if (j.status === &#x27;completed&#x27;) return chip(&#x27;done&#x27;, V.done);
   return j.scheduledDate
-    ? { cls: &#x27;live&#x27;, text: esc(shortWhen(j.scheduledDate, j.scheduledTime)) }
-    : { cls: &#x27;new&#x27;, text: V.noTime };
+    ? chip(&#x27;set&#x27;, esc(shortWhen(j.scheduledDate, j.scheduledTime)))
+    : chip(&#x27;todo&#x27;, V.noTime);
 };
 const place = j =&gt; `${esc(j.building)} · ${t().apt} ${esc(j.apartment)}`;
-const kind = j =&gt; esc(t().cats[j.category] || j.category);
 const count = closed =&gt; S.data.jobs.filter(j =&gt; (j.status === &#x27;completed&#x27;) === closed).length;
 
 function media(j, work) {
@@ -2086,32 +2165,51 @@ function media(j, work) {
     .join(&#x27;&#x27;)}&lt;/div&gt;`;
 }
 
+// jobs nobody has yet: the first to press &quot;take&quot; has it
+function offerCards() {
+  const V = t();
+  const offers = S.data.offers || [];
+  if (!offers.length) return &#x27;&#x27;;
+  const cards = offers
+    .map(o =&gt; `&lt;div class=&quot;pj-card free&quot;&gt;
+      ${cardTop(o, esc(o.building), o.urgent ? chip(&#x27;urgent&#x27;, V.urgent) : &#x27;&#x27;)}
+      &lt;p class=&quot;pj-text&quot;&gt;${esc(o.description)}&lt;/p&gt;
+      ${o.address ? line(PIN, esc(o.address)) : &#x27;&#x27;}
+      ${o.preferredDate ? line(CAL, esc(when(o.preferredDate, o.preferredTime)), V.wish) : &#x27;&#x27;}
+      &lt;div class=&quot;pj-btns&quot;&gt;
+        &lt;button class=&quot;btn btn-primary&quot; data-offer=&quot;${Number(o.id)}&quot; data-act=&quot;take&quot;&gt;${V.take}&lt;/button&gt;
+        &lt;button class=&quot;btn btn-secondary&quot; data-offer=&quot;${Number(o.id)}&quot; data-act=&quot;decline&quot;&gt;${V.skip}&lt;/button&gt;
+      &lt;/div&gt;&lt;/div&gt;`)
+    .join(&#x27;&#x27;);
+  return `&lt;div class=&quot;head-row&quot;&gt;&lt;h2&gt;${V.free}&lt;/h2&gt;&lt;/div&gt;&lt;div class=&quot;pj-grid&quot;&gt;${cards}&lt;/div&gt;`;
+}
+
 function listView() {
   const V = t();
   const done = S.tab === &#x27;history&#x27;;
   const jobs = S.data.jobs.filter(j =&gt; (j.status === &#x27;completed&#x27;) === done);
   // urgent first, then by the visit; a job with no time yet comes before the planned ones
   if (!done) jobs.sort((a, b) =&gt; b.urgent - a.urgent || String(a.scheduledDate || &#x27;&#x27;).localeCompare(String(b.scheduledDate || &#x27;&#x27;)));
-  const rows = jobs
-    .map(j =&gt; {
-      const s = jobState(j);
-      return `&lt;button class=&quot;req-row&quot; data-job=&quot;${Number(j.id)}&quot;&gt;
-        &lt;div class=&quot;req-dot ${done ? &#x27;&#x27; : &#x27;live&#x27;}&quot;&gt;&lt;/div&gt;
-        &lt;div class=&quot;req-main&quot;&gt;
-          &lt;div class=&quot;req-cat&quot;&gt;${kind(j)} · ${place(j)}&lt;/div&gt;
-          &lt;div class=&quot;req-title&quot;&gt;${esc(j.description)}&lt;/div&gt;
-          &lt;div class=&quot;req-when${j.urgent &amp;&amp; !done ? &#x27; urgent&#x27; : &#x27;&#x27;}&quot;&gt;${j.urgent &amp;&amp; !done ? V.urgent : done ? esc(utcDay(j.updatedAt)) : &#x27;#&#x27; + Number(j.id)}&lt;/div&gt;
+  const cards = jobs
+    .map(j =&gt; `&lt;button class=&quot;pj-card ${j.urgent &amp;&amp; !done ? &#x27;urgent&#x27; : &#x27;&#x27;}&quot; data-job=&quot;${Number(j.id)}&quot;&gt;
+        ${cardTop(j, place(j), &#x27;&#x27;)}
+        &lt;p class=&quot;pj-text clamp&quot;&gt;${esc(j.description)}&lt;/p&gt;
+        &lt;div class=&quot;pj-foot&quot;&gt;
+          ${jobState(j)}
+          ${j.urgent &amp;&amp; !done ? chip(&#x27;urgent&#x27;, V.urgent) : &#x27;&#x27;}
+          &lt;span class=&quot;pj-num&quot;&gt;${done ? esc(utcDay(j.updatedAt)) : &#x27;#&#x27; + Number(j.id)}&lt;/span&gt;
         &lt;/div&gt;
-        &lt;div class=&quot;req-status ${s.cls}&quot;&gt;${s.text}&lt;/div&gt;
-      &lt;/button&gt;`;
-    })
+      &lt;/button&gt;`)
     .join(&#x27;&#x27;);
   return `&lt;div class=&quot;section&quot; style=&quot;padding-top:24px; border-bottom:none;&quot;&gt;
+    ${done ? &#x27;&#x27; : offerCards()}
     &lt;div class=&quot;head-row&quot;&gt;&lt;h2&gt;${done ? V.history : V.open}&lt;/h2&gt;&lt;/div&gt;
-    ${rows || `&lt;div class=&quot;empty-note&quot;&gt;${V.empty}&lt;/div&gt;`}
+    ${cards ? `&lt;div class=&quot;pj-grid&quot;&gt;${cards}&lt;/div&gt;` : `&lt;div class=&quot;empty-note&quot;&gt;${V.empty}&lt;/div&gt;`}
     ${notices()}
   &lt;/div&gt;`;
 }
+
+const initials = name =&gt; String(name || &#x27;&#x27;).split(&#x27; &#x27;).map(w =&gt; w[0] || &#x27;&#x27;).join(&#x27;&#x27;).slice(0, 2);
 
 function jobView(j) {
   const V = t();
@@ -2119,26 +2217,28 @@ function jobView(j) {
   const work = j.photos.some(p =&gt; p.work);
   const today = new Date().toLocaleDateString(&#x27;en-CA&#x27;);
   const phone = String(j.phone || &#x27;&#x27;).replace(/[^0-9+]/g, &#x27;&#x27;);
-  const fact = (label, value) =&gt; (value ? `&lt;div&gt;&lt;small&gt;${label}&lt;/small&gt;&lt;b&gt;${value}&lt;/b&gt;&lt;/div&gt;` : &#x27;&#x27;);
   const section = (title, body) =&gt; `&lt;div class=&quot;pm-section&quot;&gt;&lt;h2 class=&quot;pm-h&quot;&gt;${title}&lt;/h2&gt;${body}&lt;/div&gt;`;
   const chevron = chevronBack();
   return `&lt;div class=&quot;form-shell&quot;&gt;&lt;div class=&quot;form-card&quot;&gt;
     &lt;div class=&quot;head-row&quot;&gt;&lt;a href=&quot;#&quot; class=&quot;back-link&quot; data-do=&quot;back&quot; aria-label=&quot;${V.back}&quot;&gt;&lt;span class=&quot;bl-ic&quot;&gt;${chevron}&lt;/span&gt;&lt;/a&gt;
-      &lt;h1&gt;${kind(j)} #${Number(j.id)}&lt;/h1&gt;&lt;/div&gt;
-    &lt;div class=&quot;rn-grid pro-facts&quot;&gt;
-      ${fact(esc(j.building), `${V.apt} ${esc(j.apartment)}`)}
-      ${fact(V.visit, j.scheduledDate ? esc(when(j.scheduledDate, j.scheduledTime)) : open ? V.noTime : &#x27;&#x27;)}
-      ${open ? fact(V.wish, esc(when(j.preferredDate, j.preferredTime))) : &#x27;&#x27;}
+      &lt;h1&gt;${kindName(j)} #${Number(j.id)}&lt;/h1&gt;&lt;/div&gt;
+    &lt;div class=&quot;pj-states&quot;&gt;${jobState(j)}${j.urgent &amp;&amp; open ? chip(&#x27;urgent&#x27;, V.urgent) : &#x27;&#x27;}&lt;/div&gt;
+    &lt;div class=&quot;pj-info&quot;&gt;
+      ${line(PIN, place(j), esc(j.address))}
+      ${j.scheduledDate ? line(CAL, esc(when(j.scheduledDate, j.scheduledTime)), V.visit) : &#x27;&#x27;}
+      ${open &amp;&amp; j.preferredDate ? line(CAL, esc(when(j.preferredDate, j.preferredTime)), V.wish) : &#x27;&#x27;}
     &lt;/div&gt;
-    ${j.address ? `&lt;p class=&quot;pm-note&quot; style=&quot;margin:0 0 10px;&quot;&gt;${esc(j.address)}&lt;/p&gt;` : &#x27;&#x27;}
     &lt;p class=&quot;pro-text&quot;&gt;${esc(j.description)}&lt;/p&gt;
     &lt;div style=&quot;margin-top:14px;&quot;&gt;${media(j, false)}&lt;/div&gt;
     ${notices()}
     ${open
-      ? section(V.resident, `&lt;div class=&quot;rn-way pro-person&quot;&gt;&lt;b&gt;${esc(j.resident)}&lt;/b&gt;
-          ${j.phone ? `&lt;span&gt;${esc(j.phone)}&lt;/span&gt;` : &#x27;&#x27;}${j.email ? `&lt;span&gt;${esc(j.email)}&lt;/span&gt;` : &#x27;&#x27;}&lt;/div&gt;
-          &lt;div class=&quot;pm-btns&quot;&gt;${phone ? `&lt;a class=&quot;btn btn-secondary&quot; href=&quot;tel:${esc(phone)}&quot;&gt;${V.call}&lt;/a&gt;` : &#x27;&#x27;}
-          ${j.email ? `&lt;a class=&quot;btn btn-secondary&quot; href=&quot;mailto:${esc(j.email)}&quot;&gt;${V.write}&lt;/a&gt;` : &#x27;&#x27;}&lt;/div&gt;`)
+      ? section(V.resident, `&lt;div class=&quot;pj-person&quot;&gt;
+          &lt;span class=&quot;pj-av&quot; aria-hidden=&quot;true&quot;&gt;${esc(initials(j.resident))}&lt;/span&gt;
+          &lt;div class=&quot;pj-name&quot;&gt;&lt;b&gt;${esc(j.resident)}&lt;/b&gt;
+            ${j.phone ? `&lt;small&gt;${esc(j.phone)}&lt;/small&gt;` : &#x27;&#x27;}${j.email ? `&lt;small&gt;${esc(j.email)}&lt;/small&gt;` : &#x27;&#x27;}&lt;/div&gt;
+          ${phone ? `&lt;a class=&quot;pj-round&quot; href=&quot;tel:${esc(phone)}&quot; aria-label=&quot;${V.call}&quot; title=&quot;${V.call}&quot;&gt;${icon(PHONE, 19, 1.7)}&lt;/a&gt;` : &#x27;&#x27;}
+          ${j.email ? `&lt;a class=&quot;pj-round&quot; href=&quot;mailto:${esc(j.email)}&quot; aria-label=&quot;${V.write}&quot; title=&quot;${V.write}&quot;&gt;${icon(MAIL, 19, 1.7)}&lt;/a&gt;` : &#x27;&#x27;}
+        &lt;/div&gt;`)
       : &#x27;&#x27;}
     ${open
       ? section(V.when, `&lt;form data-form=&quot;visit&quot;&gt;&lt;div class=&quot;grid-2&quot;&gt;
@@ -2151,6 +2251,7 @@ function jobView(j) {
             ${work ? &#x27;&#x27; : `&lt;p class=&quot;pm-hint&quot; style=&quot;margin:-8px 0 12px;&quot;&gt;${V.needPhoto}&lt;/p&gt;`}
             &lt;button class=&quot;btn btn-primary${work ? &#x27;&#x27; : &#x27; btn-off&#x27;}&quot;${work &amp;&amp; !S.busy ? &#x27;&#x27; : &#x27; disabled&#x27;}&gt;${V.ready}&lt;/button&gt;&lt;/form&gt;`)
       : work ? section(V.after, media(j, true)) : &#x27;&#x27;}
+    ${open ? `&lt;button type=&quot;button&quot; class=&quot;pro-release&quot; data-do=&quot;release&quot;&gt;${V.release}&lt;/button&gt;` : &#x27;&#x27;}
   &lt;/div&gt;&lt;/div&gt;`;
 }
 
@@ -2257,7 +2358,7 @@ document.addEventListener(&#x27;submit&#x27;, e =&gt; {
 });
 
 document.addEventListener(&#x27;click&#x27;, e =&gt; {
-  const b = e.target.closest(&#x27;[data-job], [data-tab], [data-sub], [data-do], [data-setlang]&#x27;);
+  const b = e.target.closest(&#x27;[data-job], [data-tab], [data-sub], [data-do], [data-setlang], [data-offer]&#x27;);
   if (!b) {
     if (S.langOpen &amp;&amp; !e.target.closest(&#x27;.lang-menu-wrap&#x27;)) {
       S.langOpen = false;
@@ -2276,6 +2377,24 @@ document.addEventListener(&#x27;click&#x27;, e =&gt; {
   if (b.dataset.setlang) {
     S.lang = b.dataset.setlang;
     localStorage.setItem(&#x27;pro_lang&#x27;, S.lang);
+  } else if (b.dataset.offer) {
+    act(async () =&gt; {
+      try {
+        await call(`/offers/${b.dataset.offer}/${b.dataset.act}`, &#x27;POST&#x27;);
+      } finally {
+        await load();
+      }
+      if (b.dataset.act === &#x27;take&#x27;) S.job = Number(b.dataset.offer);
+    });
+    return;
+  } else if (b.dataset.do === &#x27;release&#x27;) {
+    if (!confirm(t().releaseSure)) return;
+    act(async () =&gt; {
+      await call(`/jobs/${S.job}/release`, &#x27;POST&#x27;);
+      S.job = null;
+      await load();
+    });
+    return;
   } else if (b.dataset.job) {
     S.job = Number(b.dataset.job);
     S.note = &#x27;&#x27;;
@@ -2327,6 +2446,12 @@ document.addEventListener(&#x27;change&#x27;, e =&gt; {
 });
 
 load();
+
+// a free job can appear or be taken at any moment: look again while the list is on screen
+setInterval(() =&gt; {
+  const waiting = S.data &amp;&amp; S.tab === &#x27;open&#x27; &amp;&amp; !S.job &amp;&amp; !S.busy &amp;&amp; !S.langOpen;
+  if (waiting &amp;&amp; !document.hidden) load();
+}, 30000);
 &lt;/script&gt;
 &lt;/body&gt;
 &lt;/html&gt;
